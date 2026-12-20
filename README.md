@@ -30,6 +30,7 @@
 .
 ├── index.html            # 桌面端最终版（单文件，内嵌背景图 + 音频）
 ├── mobile.html           # 手机端最终版（单文件，内嵌背景图 + 音频）
+├── 葡萄成熟时-主歌片段.mp3  # 内嵌的背景音乐源文件（约 30.7 秒，方便试听/替换）
 ├── docs/                 # README 使用的预览截图
 │   ├── desktop-star.png
 │   ├── desktop-cards.png
